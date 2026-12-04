@@ -134,7 +134,7 @@
     {
       "id": "context7",
       "name": "Context7 MCP",
-      "version": "4.9.3",
+      "version": "4.9.4",
       "tools": 1,
       "tokens": 750,
       "method": "estimate",
