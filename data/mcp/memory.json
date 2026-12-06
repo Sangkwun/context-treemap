@@ -145,6 +145,19 @@
         "pct": 0,
         "tools": 0
       }
+    },
+    {
+      "version": "2.2.3",
+      "date": "2026-12-06",
+      "tools": 9,
+      "tokens": 6750,
+      "method": "estimate",
+      "toolNames": [],
+      "change": {
+        "tokens": 0,
+        "pct": 0,
+        "tools": 0
+      }
     }
   ]
 }
