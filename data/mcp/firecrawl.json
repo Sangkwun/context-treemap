@@ -766,6 +766,28 @@
         "pct": 0,
         "tools": 0
       }
+    },
+    {
+      "version": "3.47.0",
+      "date": "2026-12-23",
+      "tools": 8,
+      "tokens": 6000,
+      "method": "estimate",
+      "toolNames": [
+        "Article",
+        "Research brief",
+        "Dataset",
+        "Playbook",
+        "FAQ",
+        "Notes",
+        "App",
+        "Workflow"
+      ],
+      "change": {
+        "tokens": 0,
+        "pct": 0,
+        "tools": 0
+      }
     }
   ]
 }
